@@ -43,5 +43,5 @@ claude mcp add --transport http skdatalabs-b2b https://api.skdatalabs.com/mcp/b2
 | **Growth All-in-One** | **$99/mo** | **2,500 full KYB + B2B API calls/mo** + **BOTH Weekly FMCSA & SEC Form D CSV Drops** + 200 D1 watched vendors | [Upgrade Growth ($99)](https://api.skdatalabs.com/packs#checkout) |
 | **Scale / x402 Agents** | **$299/mo**<br>*(or $0.01–$0.22)* | **10,000 API calls/mo** + 2,000 D1 monitors, or headless pay-per-call **x402 USDC** on Base & Solana | [Scale & Web3 2-Sec Unlock](https://api.skdatalabs.com/packs#checkout) |
 
-> **2-Second Non-Custodial Web3 Activation (Zero Signup):** Send `$29`, `$49`, `$99`, or `$299` USDC/USDT on **Base / Ethereum / BNB / Arbitrum** (`0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A`) or **TRON TRC-20** (`TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P`) and paste your `txHash` at **[api.skdatalabs.com/packs](https://api.skdatalabs.com/packs)** (or `POST /v1/billing/verify-tx`).
+> **2-Second Non-Custodial Web3 Activation (Zero Signup):** Send `$29`, `$49`, `$99`, or `$299` USDC/USDT on **Base / Ethereum / BNB / Arbitrum** (`0xFDdE13D4E1503aB8b559681509F9Ab3Cf5F1cF6A`) or **TRON TRC-20** (`TZ2ueDzhLTuYEBceS9QpSYTXJicFMBWh4P`) and paste your `txHash` at **[api.skdatalabs.com/packs](https://api.skdatalabs.com/packs)** (or `POST /v1/billing/buy-pack-x402`).
 
