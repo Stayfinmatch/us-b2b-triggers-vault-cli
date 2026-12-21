@@ -13,16 +13,23 @@ Pull verified US high-intent B2B buying triggers directly into **Excel CSV, Clay
 
 ## Quick Start (Zero-Key Live Preview vs. Full Unmasked CSV Export)
 
+1. Free Live Preview (returns 5 real today/recent companies with masked emails/phones):
+
 ```bash
-# 1. Free Live Preview (returns 5 real today/recent companies with masked emails/phones):
 curl -s "https://api.skdatalabs.com/v1/datasets/fmcsa-brokers?state=TX" | jq .
 curl -s "https://api.skdatalabs.com/v1/datasets/sec-form-d?minAmountUsd=1000000" | jq .
+```
 
-# 2. Full Unmasked Excel CSV Export (with paid skv_live_... key from https://api.skdatalabs.com/packs):
+2. Full Unmasked Excel CSV Export (with paid skv_live_... key from https://api.skdatalabs.com/packs):
+
+```bash
 curl -sL "https://api.skdatalabs.com/v1/datasets/fmcsa-brokers?format=csv&apiKey=skv_live_YOUR_KEY" -o fmcsa_brokers.csv
 curl -sL "https://api.skdatalabs.com/v1/datasets/sec-form-d?format=csv&apiKey=skv_live_YOUR_KEY" -o sec_form_d_startups.csv
+```
 
-# 3. Connect Focused B2B MCP to Claude / ChatGPT / Cursor:
+3. Connect Focused B2B MCP to Claude / ChatGPT / Cursor:
+
+```bash
 claude mcp add --transport http skdatalabs-b2b https://api.skdatalabs.com/mcp/b2b
 ```
 
